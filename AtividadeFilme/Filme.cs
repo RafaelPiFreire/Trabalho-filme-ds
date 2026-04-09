@@ -1,16 +1,13 @@
-namespace atividade_2DS.AtividadeFilme
+using atividade_ds_filme;
+namespace atividade_ds_filme
 {
-    public class Filme
+    public class Filme : Midia
     {
-        public string? Titulo { get; }
-        public int? Duracao { get; }
-        public Categoria Genero { get; }
+        public Categoria Genero { get; set;}
 
-        public Filme(string? titulo, int? duracao, Categoria genero)
+        public Filme(string? titulo, int? duracao, Categoria genero) : base(titulo, duracao)
         {
             Genero = genero;
-            Titulo = titulo;
-            Duracao = duracao;
         }
 
         public void Exibir()
@@ -25,7 +22,7 @@ namespace atividade_2DS.AtividadeFilme
             }
             else
             {
-                Console.WriteLine($"Filme: {Titulo} | Duracao: {Duracao} min | Genero: {Genero.Nome}");
+                Console.WriteLine($"Filme: {Titulo} | Duracao: {Duracao}| Genero: {Genero.Nome}");
             }
         }
     }

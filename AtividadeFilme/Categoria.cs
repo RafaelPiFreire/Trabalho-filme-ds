@@ -1,4 +1,5 @@
-namespace atividade_2DS.AtividadeFilme
+using atividade_ds_filme;
+namespace atividade_ds_filme
 {
     public class Categoria
     {

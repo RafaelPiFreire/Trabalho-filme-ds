@@ -1,4 +1,4 @@
-﻿using atividade_2DS.AtividadeFilme;
+﻿using atividade_ds_filme;
 
 class Program
 {

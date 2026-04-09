@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "trabalho_Ds/1.0.0": {
+        "runtime": {
+          "trabalho_Ds.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "trabalho_Ds/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

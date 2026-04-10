@@ -1,0 +1,15 @@
+D:\2DS\DS\trabalho_Ds\bin\Debug\net10.0\atividade_2DS.exe
+D:\2DS\DS\trabalho_Ds\bin\Debug\net10.0\atividade_2DS.deps.json
+D:\2DS\DS\trabalho_Ds\bin\Debug\net10.0\atividade_2DS.runtimeconfig.json
+D:\2DS\DS\trabalho_Ds\bin\Debug\net10.0\atividade_2DS.dll
+D:\2DS\DS\trabalho_Ds\bin\Debug\net10.0\atividade_2DS.pdb
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.GeneratedMSBuildEditorConfig.editorconfig
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.AssemblyInfoInputs.cache
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.AssemblyInfo.cs
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.csproj.CoreCompileInputs.cache
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.sourcelink.json
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.dll
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\refint\atividade_2DS.dll
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.pdb
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\atividade_2DS.genruntimeconfig.cache
+D:\2DS\DS\trabalho_Ds\obj\Debug\net10.0\ref\atividade_2DS.dll
